@@ -1,0 +1,8 @@
+rule_id,action,rows_affected,description
+FH-R01,standardized_text,3,Stripped leading/trailing spaces on text columns (count shows changed restaurant_name rows).
+FH-R02,removed_exact_duplicates,1,Removed exact duplicate rows across all columns (keep='first').
+FH-R03,flagged_repeated_id,2,Flagged rows sharing a repeated order_id after exact-duplicate removal.
+FH-R04,converted_to_numeric_and_flagged,737,Converted non-numeric ratings ('Not given') to NaN (never 0) and set flag_rating_missing.
+FH-R05,flagged_extreme_delivery,1,"Flagged extreme delivery_time outside Tukey IQR bounds [8.0, 40.0] min."
+FH-R06,derived_delay_flag,431,Flagged delayed orders where delivery_time > 75th percentile (28.00 min).
+FH-R07,derived_total_time,1900,Computed total_time_minutes = food_preparation_time + delivery_time.

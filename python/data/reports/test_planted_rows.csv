@@ -1,0 +1,4 @@
+order_id,customer_id,restaurant_name,cuisine_type,cost_of_the_order,day_of_the_week,rating,food_preparation_time,delivery_time,test_label
+1479445,337525,Hangawi,Korean,30.75,Weekend,Not given,25,150,PLANTED_EXTREME_150MIN
+1477147,337525,Hangawi,Korean,30.75,Weekend,Not given,25,20,PLANTED_EXACT_DUPLICATE
+1477685,358141,Blue Ribbon Sushi Izakaya,Japanese,12.08,Weekend,3,25,23,PLANTED_REPEATED_ID_CHANGED_RATING

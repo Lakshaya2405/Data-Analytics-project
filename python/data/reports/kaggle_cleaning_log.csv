@@ -1,0 +1,10 @@
+rule_id,action,rows_affected,description
+KG-R01,stripped_whitespace,325637,Stripped leading/trailing spaces across text columns (count = modified cell values).
+KG-R02,removed_min_prefix,45593,Removed '(min) ' prefix from Time_taken(min) and converted to numeric time_taken_min.
+KG-R03,removed_conditions_prefix,45593,Removed 'conditions ' prefix from Weatherconditions into weather_conditions.
+KG-R04,standardized_nan_strings,4225,Replaced literal 'NaN' / empty strings with true missing values (NaN); count = rows with >=1 affected column.
+KG-R05,converted_numeric_columns,45593,"Converted Delivery_person_Age, Delivery_person_Ratings, and multiple_deliveries to numeric."
+KG-R06,nullified_invalid_ratings,53,Set Delivery_person_Ratings > 5 to missing (NaN) and flagged in flag_rating_above_5.
+KG-R07,nullified_outside_india_distance,4071,"Set distance_km to missing where coordinates fall outside India (lat [6.0,38.0], lon [68.0,98.0])."
+KG-R08,derived_day_type,45593,Parsed Order_Date (%d-%m-%Y) to derive order_day_name and day_type (Weekday vs Weekend).
+KG-R09,derived_delay_flag,11269,Flagged delayed orders where time_taken_min > 75th percentile (32.00 min).

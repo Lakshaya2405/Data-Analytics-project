@@ -1,0 +1,3 @@
+day_type,orders,mean_time_min,median_time_min,delayed_orders,delay_share_pct
+Weekday,33054,26.311550795667696,26.0,8172,24.723180250499183
+Weekend,12539,26.249940186617753,25.0,3097,24.698939309354813

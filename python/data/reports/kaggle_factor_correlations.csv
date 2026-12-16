@@ -1,0 +1,6 @@
+variable,n_valid,spearman_rho,p_value
+distance_km,41522,0.3201,0.0
+Delivery_person_Age,43739,0.3114,0.0
+Delivery_person_Ratings,43632,-0.2942,0.0
+multiple_deliveries,44600,0.3393,0.0
+Vehicle_condition,45593,-0.222,0.0
